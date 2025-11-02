@@ -1,0 +1,6 @@
+com\reliefline\ReliefLineApplication.class
+com\reliefline\App.class
+com\reliefline\model\User.class
+com\reliefline\controller\UserController.class
+com\reliefline\repository\UserRepository.class
+com\reliefline\model\User$Role.class
